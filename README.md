@@ -8,7 +8,7 @@ A cbBTC scalp bot for make.fun's "BTC scalp race on 1-minute bars: race a tradin
 
 ## Strategy
 
-Twelve-Step Grid: 100 USDC lots (at most ten) traded around a 45-bar exponential average of the close. A 12 bp move up from the last trade price buys a lot; a 12 bp move down buys the dip while the close stays within 30 bp below the average and sells the oldest lot once the trend has broken further than that. A lot is banked at +30 bp over its fill price (at most two lots per bar), and a 40 bp plunge below the average buys a lot on its own. Fully deterministic integer math — no clock, no environment, no randomness — so two runs agree exactly.
+Twelve-Step Grid: 100 USDC lots (at most ten) traded around a 45-bar exponential average of the close. A 12 bp move up from the last trade price buys a lot; a 12 bp move down buys the dip while the close stays within 30 bp below the average and sells the oldest lot once the trend has broken further than that. A lot is banked at +38 bp over its fill price (at most two lots per bar), and a 40 bp plunge below the average buys a lot on its own. Fully deterministic integer math — no clock, no environment, no randomness — so two runs agree exactly.
 
 ## Run it
 

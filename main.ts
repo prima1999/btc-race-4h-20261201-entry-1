@@ -10,7 +10,7 @@
 // of the close. A 12 bp move up from the last trade price buys a lot, a 12 bp
 // move down buys the dip while the close stays within 30 bp below the average
 // and sells the oldest lot once the trend has broken further than that. A
-// lot is banked when it gains 30 bp over its fill price, at most two lots per
+// lot is banked when it gains 38 bp over its fill price, at most two lots per
 // bar. A 40 bp plunge below the average buys a lot on its own, at most one
 // every five bars, because sharp dips in this pool snap back. No shorts, no
 // leverage, no clock, no environment, no randomness: every decision is a
@@ -18,7 +18,7 @@
 //
 // Costs: a 100 USDC round trip pays about 15 bp (8 bp fees, 4 bp slippage,
 // ~3 bp impact at the pool depths this window shows), so the 12 bp grid step
-// plus the 30 bp take-profit clear the round trip with room to spare, while
+// plus the 38 bp take-profit clear the round trip with room to spare, while
 // the small lot size keeps every whipsaw cheap. The grid plus the take-profit
 // together turn over roughly one lot every eight bars, comfortably above the
 // 20-trade guardrail on any 240-bar stretch of the dev window.
@@ -31,7 +31,7 @@ const LOT_QUOTE_UNITS = 100_000_000n;
 const MAX_LOTS = 10;
 const MAX_SLIPPAGE_BPS = 100;
 const GRID_BPS = 12n;
-const TAKE_PROFIT_BPS = 30n;
+const TAKE_PROFIT_BPS = 38n;
 const TREND_TOL_BPS = 30n;
 const DEEP_DIP_BPS = 40n;
 const DEEP_COOLDOWN_BARS = 5;
